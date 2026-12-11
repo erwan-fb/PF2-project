@@ -1,1 +1,1 @@
-let game_hello () = "Hello!"
+let game_hello () = "Hello SPIN World!"

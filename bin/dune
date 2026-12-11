@@ -1,0 +1,3 @@
+(executable
+ (name spin)
+ (libraries libspin))

@@ -1,0 +1,6 @@
+(library
+ (name tests_unitaires)
+ (inline_tests)
+ (libraries libspin)
+ (preprocess
+  (pps ppx_inline_test)))

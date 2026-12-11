@@ -1,0 +1,6 @@
+Le code est decoupe en 2 repertoires :
+- lib/ contient les modules et interfaces implementant les divers elements du jeu mais n'implemente pas le programme principal. Le fichier lib/dune contient une directive qui fait que dune creera une bibliotheque appelee libspin contenant tous ces modules de lib/ et utilisable par les modules de bin/. Ces modules peuvent utiliser les bibliotheque "graphics" et "unix".
+- bin/ contient les modules du programme principal (notamment, le module principal : spin.ml). Ces modules peuvent utiliser les modules de la bibliotheque libspin (en faisant un "open Libspin"). Le fichier bin/dune ne permet pas, dans la configuration qui vous est donnee, que les modules de bin/ utilisent d'autres bibliotheques que Libspin (telles que "graphics" et "unix", ou les tests "let%test").
+- test/ contient les modules de tests unitaires de la forme `let%test`. Ces modules peuvent utiliser les modules de la bibliotheque libspin (en faisant un "open Libspin"). Le fichier test/dune ne permet pas, dans la configuration qui vous est donnee, que les modules de test/ utilisent d'autres bibliotheques que Libspin.
+
+Le repertoire rapport/ devra contenir votre rapport au format PDF.

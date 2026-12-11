@@ -1,6 +1,6 @@
 (** La projection du jeu sur une image. Aucune règle de jeu ici. *)
 
-type frame = { score : int }
+type frame = Game.frame
 (*
   score:          int
   pos tank:       float
@@ -8,6 +8,7 @@ type frame = { score : int }
 
   etat briques: x y
   etat ennemis: x y
+    -> direction calculee selon y
   etat bombes: x y dx dy
 *)
 
